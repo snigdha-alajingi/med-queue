@@ -1,0 +1,5 @@
+Hospital_Name,Area,lat,lon,Severity_Level,Staff_on_Duty,Wait_Time_Mins
+City General,Downtown,40.7128,-74.0060,3,10,45
+St. Jude,Suburbs,40.7306,-73.9352,5,5,120
+Memorial Health,Downtown,40.7580,-73.9855,4,12,60
+Westside Clinic,West End,40.7829,-73.9654,2,15,20
